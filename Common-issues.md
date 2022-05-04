@@ -1,3 +1,11 @@
+## `ERC20: transfer amount exceeds allowance`
+
+This happens if you use a wallet that never reinforced before on Crabada.
+
+You need to allow the Crabada's contract to spend TUS for you.
+
+The simplest way is to reinforce at least once from the browser on play.crabada.com.
+
 ## `Non-hexadecimal digit found`
 
 Make sure you put in _.env_ your private key, not the seed phrase.
