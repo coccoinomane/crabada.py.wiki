@@ -1,4 +1,4 @@
-Follow these steps to migrate the bot to the new Swimmer Network chain.
+Follow these steps to use the bot to the new Swimmer Network chain.
 
 # A. Migrate
 
