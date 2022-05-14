@@ -1,4 +1,6 @@
-Follow these steps to use the bot to the new Swimmer Network chain.
+The Great Crabada Migration is upon us!
+
+Follow these simple steps to snib-snib with the both on the new Swimmer Network chain 🦀
 
 # A. Migrate
 
@@ -14,5 +16,7 @@ Follow these steps to use the bot to the new Swimmer Network chain.
 
 # C. Run the bot
 1. Check out the pull request at https://github.com/coccoinomane/crabada.py/pull/8. **IMPORTANT**: This is still a beta, use it at your own risk!
-2. Send a team mining using the bot, for example `python -m bin.mining.sendTeamsMining <your address>`.
-3. The first time you reinforce on Swimmer, do it manually on the website. Successive reinforcement can be made by the bot.
+2. Send your teams mining with the bot as usual, for example: `python -m bin.mining.sendTeamsMining <your address>`.
+3. Same for reinforcing: `python3 -m bin.mining.reinforceDefense <your address>`.
+
+If you encounter issues, feel free to drop a message [here](https://github.com/coccoinomane/crabada.py/pull/8).
