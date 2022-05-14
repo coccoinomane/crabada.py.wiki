@@ -1,4 +1,4 @@
-The easiest way to run the bot without human supervision is using the `bin.mining.run` command.
+The easiest way to run the bot without human supervision is using the `bin.mining.run` command, as described in the [README](https://github.com/coccoinomane/crabada.py).
 
 If you need a more fine-grained control, or you want to automate looting operations, you should consider setting a cron job: this is what this Wiki article is about.
 
