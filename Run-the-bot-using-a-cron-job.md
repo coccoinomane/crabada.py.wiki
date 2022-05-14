@@ -1,4 +1,6 @@
-In order to run the bot without human supervision, you'll need to set a cron job.
+The easiest way to run the bot without human supervision is using the `bin.mining.run` command.
+
+If you need a more fine-grained control, or you want to automate looting operations, you should consider setting a cron job: this is what this Wiki article is about.
 
 I would recommend to do it on a remote server, for example on Vultr, AWS or Google Cloud; if you can't be bothered, you can also do it on your computer: just make sure you keep the computer turned on all the time.
 
