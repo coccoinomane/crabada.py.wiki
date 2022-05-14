@@ -1,6 +1,6 @@
 The Great Crabada Migration is upon us!
 
-Follow these simple steps to snib-snib with the both on the new Swimmer Network chain 🦀
+Follow these simple steps to snib-snib with the bot on the new Swimmer Network chain 🦀
 
 # A. Migrate
 
