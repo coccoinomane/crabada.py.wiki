@@ -1,1 +1,1 @@
-The bot works on Windows, including the cron automations... we just need a volunteer to write a guide here ;-)
+Crabada.py does work fine on Windows, including the cron automations... we just need a volunteer to write a guide here ;-)
