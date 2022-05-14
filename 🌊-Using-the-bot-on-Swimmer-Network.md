@@ -15,8 +15,8 @@ Follow these simple steps to snib-snib with the both on the new Swimmer Network 
 3. In your _.env_, remove any `MAX_GAS` parameter you might have used in the past: the Swimmer Network currently uses a fixed gas fee, therefore there is no need of gas control parameter.
 
 # C. Run the bot
-1. Check out the pull request at https://github.com/coccoinomane/crabada.py/pull/8. **IMPORTANT**: This is still a beta, use it at your own risk!
+1. Update the bot to the lastest commint on `master`.
 2. Send your teams mining with the bot as usual, for example: `python -m bin.mining.sendTeamsMining <your address>`.
 3. Same for reinforcing: `python -m bin.mining.reinforceDefense <your address>`.
 
-If you encounter issues, feel free to drop a message [here](https://github.com/coccoinomane/crabada.py/pull/8).
+If you encounter issues, feel free to drop a message [in this Discussion](https://github.com/coccoinomane/crabada.py/discussions/104) 🙂
