@@ -1,4 +1,4 @@
-The easiest way to run the bot without human supervision is using the `bin.mining.run` command, as described in the [README](https://github.com/coccoinomane/crabada.py).
+The easiest way to run Crabada.py without human supervision is using the `bin.mining.run` command, as described in the [README](https://github.com/coccoinomane/crabada.py).
 
 If you need a more fine-grained control, or you want to automate looting operations, you should consider setting a cron job: this is what this Wiki article is about.
 
@@ -21,3 +21,7 @@ Follow these instructions to send all available teams mining & to collect reward
    ```
    2,12,22,32,42,52 * * * * cd $HOME/crabada.py && python -m bin.mining.reinforceDefense <your address>
    ```
+
+### - Windows instructions
+
+You need to rely on Powershell: volunteer needed to write this wiki section 🙂
