@@ -1,5 +1,3 @@
-# Support for multiple teams
-
 Crabada.py can handle multiple teams, you just need to register their IDs and strategies in the .env file:
 
 ```bash
