@@ -15,8 +15,8 @@ The only requirements of Crabada.py are Python 3.9 and pip.
 
 ## - Docker
 
-See [[🐳 Run with docker]].
+See the Wiki page [🐳 Run with docker](https://github.com/coccoinomane/crabada.py/wiki/%F0%9F%90%B3--Run-with-docker).
 
-## - Windows
+## - Windows
 
-Looking for volunteers to fill the Wiki page "[[Windows Tutorial [TODO]]]" 🙏
+Looking for volunteers to fill the Wiki page "[Windows Tutorial [TODO]](https://github.com/coccoinomane/crabada.py/wiki/Windows-Tutorial-%5BTODO%5D)" 🙏
