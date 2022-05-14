@@ -21,7 +21,7 @@ The last command will run the `bin.mining.run` script, which takes care of all t
 
 Make sure to remove from your _.env_:
 
-- all comments (`#`)
+- all inline comments (`#`)
 - all single quotes (`'`)
 - all double quotes (`''`)
 
