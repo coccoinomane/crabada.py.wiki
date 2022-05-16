@@ -1,1 +1,1 @@
-Crabada.py does work fine on Windows, including the cron automations... we just need a volunteer to write a guide here ;-)
+Crabada.py does work fine on Windows, including the cron automations (with Task Scheduler)... we just need a volunteer to write a guide here ;-)
